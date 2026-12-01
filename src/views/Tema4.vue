@@ -110,7 +110,7 @@
               p Mareo o sensación previa de debilidad, palidez, sudoración fría, visión borrosa, pérdida breve de la conciencia con caída y recuperación rápida y completa en menos de un minuto.
           .row(titulo="Manejo del desmayo")
             .col-12.mb-0.mb-md-0
-              p Se acuesta a la persona boca arriba, se elevan sus piernas unos treinta centímetros, se afloja la ropa y se garantiza aire fresco. Al recuperarse, se mantiene acostada unos minutos y se incorpora despacio
+              p Se acuesta a la persona boca arriba, se elevan sus piernas unos treinta centímetros, se afloja la ropa y se garantiza aire fresco. Al recuperarse, se mantiene acostada unos minutos y se incorpora despacio.
           .row(titulo="Recomendaciones ante el desmayo")
             .col-12.mb-0.mb-md-0
               p No se sienta ni se levanta a la persona de inmediato y no se le dan bebidas mientras esté aturdida. Se activa el sistema de emergencias si no recupera la conciencia en un minuto, si se golpeó la cabeza, si tiene dolor en el pecho o si el episodio ocurre en un adulto mayor.

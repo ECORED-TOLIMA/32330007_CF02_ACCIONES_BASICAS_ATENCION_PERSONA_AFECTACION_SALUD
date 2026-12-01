@@ -302,7 +302,7 @@
                 td(data-aos="fade-down")(style="background-color: #F6F6F6") Pulso
                 td(data-aos="fade-down")(style="background-color: #F6F6F6") 60 a 100 latidos por minuto
                 td(data-aos="fade-down")(style="background-color: #F6F6F6") Taquicardia o bradicardia
-                td(data-aos="fade-down")(style="background-color: #F6F6F6") Hemorragia, <em>shock</em>, estrés, alteraciones cardíacas
+                td(data-aos="fade-down")(style="background-color: #F6F6F6") Hemorragia, <em>shock</em>, estrés, alteraciones cardíacas.
               tr
                 td(data-aos="fade-down") Respiración
                 td(data-aos="fade-down") 12 a 20 respiraciones por minuto
@@ -312,17 +312,17 @@
                 td(data-aos="fade-down")(style="background-color: #F6F6F6") Llenado capilar
                 td(data-aos="fade-down")(style="background-color: #F6F6F6") Menor de 2 segundos
                 td(data-aos="fade-down")(style="background-color: #F6F6F6") Retardado
-                td(data-aos="fade-down")(style="background-color: #F6F6F6") Compromiso circulatorio, <em>shock</em>
+                td(data-aos="fade-down")(style="background-color: #F6F6F6") Compromiso circulatorio, <em>shock</em>.
               tr
                 td(data-aos="fade-down") Color de la piel
                 td(data-aos="fade-down") Rosado
                 td(data-aos="fade-down") Pálido o cianótico
-                td(data-aos="fade-down") Mala perfusión o falta de oxígeno
+                td(data-aos="fade-down") Mala perfusión o falta de oxígeno.
               tr
                 td(data-aos="fade-down")(style="background-color: #F6F6F6") Temperatura de la piel
                 td(data-aos="fade-down")(style="background-color: #F6F6F6") Tibia
                 td(data-aos="fade-down")(style="background-color: #F6F6F6") Fría o caliente
-                td(data-aos="fade-down")(style="background-color: #F6F6F6") Alteraciones circulatorias o infecciosas
+                td(data-aos="fade-down")(style="background-color: #F6F6F6") Alteraciones circulatorias o infecciosas.
     p.mb-4 El reconocimiento de las desviaciones frente a estos valores permite identificar de manera temprana unas condiciones críticas. Por ejemplo, una frecuencia respiratoria elevada asociada a un pulso débil puede indicar un estado de compensación ante una pérdida de volumen, mientras que un llenado capilar retardado y piel fría sugieren compromiso circulatorio.
     .row.justify-content-center.align-items-center.mb-4
       .col.col-lg-1.col-6.col-md-6.order-lg-1.order-1.mb-lg-0.mb-3.d-none.d-lg-block
